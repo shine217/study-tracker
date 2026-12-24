@@ -10,7 +10,20 @@
   <main class="app">
     <h1>学习打卡小站</h1>
     <p class="subtitle">每天记一件学到的事，坚持看得见。</p>
-    <div class="notice">基础版本已就绪，交互功能正在开发中……</div>
+
+    <form id="task-form" class="form">
+      <input id="task-input" type="text" placeholder="今天学到了什么？" maxlength="80" autocomplete="off" required>
+      <button type="submit">添加</button>
+    </form>
+
+    <div class="bar">
+      <span id="summary">共 0 项，已完成 0 项</span>
+      <button id="clear-done" type="button" class="link-btn">清除已完成</button>
+    </div>
+
+    <ul id="task-list" class="list"></ul>
+    <p id="empty" class="empty">还没有记录，写下第一条吧。</p>
   </main>
+  <script src="app.js"></script>
 </body>
 </html>
